@@ -1,4 +1,4 @@
-<resources>
+    <resources>
     <string name="app_name">Nexus</string>
     <string name="chat_select_model">Select a model ...</string>
     <string name="chat_loading_model">Loading model...</string>
