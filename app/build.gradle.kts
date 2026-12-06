@@ -12,7 +12,7 @@ android {
     ndkVersion = "27.2.12479018"
 
     defaultConfig {
-        applicationId = "io.shubham0204.smollmandroid"
+        applicationId = "io.jodayc.nexus"
         minSdk = 26
         targetSdk = 36
         versionCode = 17
